@@ -1,9 +1,9 @@
 module github.com/larscom/bitvavo-go/v2
 
-go 1.24.6
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/goccy/go-json v0.12.0
 	github.com/joho/godotenv v1.5.1
 	github.com/orsinium-labs/enum v1.5.0
